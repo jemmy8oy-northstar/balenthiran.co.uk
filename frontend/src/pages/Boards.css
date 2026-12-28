@@ -62,6 +62,11 @@
   gap: 24px;
 }
 
+/* index.css adds a bottom margin to every section on phones; the grid gap already spaces these. */
+.boards-stages section {
+  margin-bottom: 0;
+}
+
 .boards-stages ul {
   display: grid;
   gap: 8px;
@@ -124,7 +129,7 @@ a.boards-card:hover {
 /* A column per stage, as on the sprint boards this replaces. */
 @media (min-width: 769px) {
   .boards-stages {
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     align-items: start;
   }
 }
