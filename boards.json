@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:35:00Z",
+  "updated": "2026-12-28T12:45:00Z",
   "featureStages": [
     "In Progress",
     "Planning",
@@ -42,10 +42,30 @@
         {
           "id": "james-ai",
           "name": "James AI",
-          "note": "In use",
+          "note": "In use. Its roadmap is inside",
           "stage": "On Going - Passive",
           "about": "The iPhone app James films in. It shows Claude's questions while he talks.",
           "features": [
+            {
+              "name": "1. Plan by video, voice or text",
+              "note": "An app for anyone to plan a project with the bot. Files stay on the device at first",
+              "stage": "Backlog"
+            },
+            {
+              "name": "2. GitHub",
+              "note": "Plans upload to GitHub instead of only staying on the device",
+              "stage": "Backlog"
+            },
+            {
+              "name": "3. A bot that builds the ideas",
+              "note": "Hosted in the cloud. Needs a lot of design first",
+              "stage": "Backlog"
+            },
+            {
+              "name": "4. Spec and tests",
+              "note": "Spec says what's wanted, tests show what's built, and coverage shows a repo's health",
+              "stage": "Backlog"
+            },
             {
               "name": "Faster questions",
               "note": "About 30 seconds after filming stops",
@@ -69,12 +89,6 @@
           ]
         },
         {
-          "id": "next-kit",
-          "name": "The next Kit",
-          "note": "Discussion only for now",
-          "stage": "Planning"
-        },
-        {
           "id": "website",
           "name": "balenthiran.co.uk",
           "note": "To be rewritten by hand, without AI",
@@ -83,7 +97,7 @@
         {
           "id": "kit",
           "name": "Kit",
-          "note": "Online, no work",
+          "note": "Online, no work. What comes next is James AI's roadmap",
           "stage": "On Hold"
         },
         {
