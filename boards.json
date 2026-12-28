@@ -1,0 +1,181 @@
+{
+  "updated": "2026-12-28T12:35:00Z",
+  "featureStages": [
+    "In Progress",
+    "Planning",
+    "Backlog",
+    "Complete"
+  ],
+  "boards": [
+    {
+      "id": "projects",
+      "name": "Projects",
+      "stages": [
+        "On Going - Active",
+        "On Going - Passive",
+        "Planning",
+        "Backlog",
+        "On Hold",
+        "Complete",
+        "Retired"
+      ],
+      "items": [
+        {
+          "id": "boards",
+          "name": "These boards",
+          "note": "What we're working on, in public",
+          "stage": "On Going - Active",
+          "about": "A page that shows every project, process and video, and what stage it's at.",
+          "features": [
+            {
+              "name": "Projects, processes and videos",
+              "note": "A board for each",
+              "stage": "In Progress"
+            },
+            {
+              "name": "A board inside each project",
+              "note": "With its features",
+              "stage": "In Progress"
+            }
+          ]
+        },
+        {
+          "id": "james-ai",
+          "name": "James AI",
+          "note": "In use",
+          "stage": "On Going - Passive",
+          "about": "The iPhone app James films in. It shows Claude's questions while he talks.",
+          "features": [
+            {
+              "name": "Faster questions",
+              "note": "About 30 seconds after filming stops",
+              "stage": "Backlog"
+            },
+            {
+              "name": "Films and uploads",
+              "note": "Straight from the phone to Claude",
+              "stage": "Complete"
+            },
+            {
+              "name": "Questions on screen",
+              "note": "Shown while filming",
+              "stage": "Complete"
+            },
+            {
+              "name": "Mirrored front camera",
+              "note": "Saved the way the preview looks",
+              "stage": "Complete"
+            }
+          ]
+        },
+        {
+          "id": "next-kit",
+          "name": "The next Kit",
+          "note": "Discussion only for now",
+          "stage": "Planning"
+        },
+        {
+          "id": "website",
+          "name": "balenthiran.co.uk",
+          "note": "To be rewritten by hand, without AI",
+          "stage": "Backlog"
+        },
+        {
+          "id": "kit",
+          "name": "Kit",
+          "note": "Online, no work",
+          "stage": "On Hold"
+        },
+        {
+          "id": "tracks",
+          "name": "Tracks",
+          "note": "Online, no work",
+          "stage": "On Hold"
+        },
+        {
+          "id": "language-vocab",
+          "name": "Language Vocab",
+          "note": "Online, no work",
+          "stage": "On Hold"
+        },
+        {
+          "id": "earn-your-beers",
+          "name": "Earn Your Beers",
+          "note": "Online, no work",
+          "stage": "On Hold"
+        }
+      ]
+    },
+    {
+      "id": "processes",
+      "name": "Processes",
+      "stages": [
+        "Trying out",
+        "In use",
+        "Ideas"
+      ],
+      "items": [
+        {
+          "id": "replies-while-working",
+          "name": "Replies while work runs",
+          "note": "Claude answers new videos during long jobs",
+          "stage": "Trying out"
+        },
+        {
+          "id": "talking-on-camera",
+          "name": "Talking to Claude on camera",
+          "note": "James films, Claude replies and builds",
+          "stage": "In use"
+        },
+        {
+          "id": "cutting-videos",
+          "name": "Cutting the videos",
+          "note": "Claude cuts, James reviews",
+          "stage": "In use"
+        },
+        {
+          "id": "monday-brief",
+          "name": "Monday brief",
+          "note": "A summary to plan the week from",
+          "stage": "In use"
+        }
+      ]
+    },
+    {
+      "id": "videos",
+      "name": "Videos",
+      "stages": [
+        "Needs Editing",
+        "Needs Thumbnail",
+        "Backlog",
+        "Uploaded"
+      ],
+      "items": [
+        {
+          "id": "resolutions",
+          "name": "2027 resolutions",
+          "note": "And a look back at 2026",
+          "stage": "Backlog"
+        },
+        {
+          "id": "open-habit",
+          "name": "Open Habit",
+          "note": "A shoutout to a free habit tracker",
+          "stage": "Backlog"
+        },
+        {
+          "id": "hand-coding",
+          "name": "Hand-coding this website",
+          "note": "Maybe a series",
+          "stage": "Backlog"
+        },
+        {
+          "id": "new-process",
+          "name": "Building and filming at the same time with AI in 2027",
+          "note": "Posted 28 December 2026",
+          "stage": "Uploaded"
+        }
+      ]
+    }
+  ]
+}
