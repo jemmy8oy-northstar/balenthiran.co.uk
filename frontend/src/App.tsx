@@ -13,6 +13,7 @@ import EarnYourDrinksDetail from './pages/EarnYourDrinksDetail'
 import HabitTrackerDetail from './pages/HabitTrackerDetail'
 import TranscriptionVideoEditorDetail from './pages/TranscriptionVideoEditorDetail'
 import Apps from './pages/Apps'
+import Boards from './pages/Boards'
 import KitStudioSplash from './pages/KitStudioSplash'
 import { isKitStudioHost } from './kitStudioHost'
 
@@ -47,6 +48,7 @@ function App() {
               <Route path="/projects/transcription-video-editor" element={<TranscriptionVideoEditorDetail />} />
               <Route path="/youtube" element={<YouTubeDetail />} />
               <Route path="/apps" element={<Apps />} />
+              <Route path="/boards/:boardId?/:itemId?" element={<Boards />} />
             </Routes>
           </main>
 

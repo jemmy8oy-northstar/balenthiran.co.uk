@@ -76,6 +76,10 @@ const Navbar: React.FC = () => {
           Apps
           {isActive(config.navigation.apps) && <ActiveDot />}
         </Link>
+        <Link to={config.navigation.boards} onClick={() => setIsMenuOpen(false)} style={getLinkStyle(config.navigation.boards)}>
+          Boards
+          {isActive(config.navigation.boards) && <ActiveDot />}
+        </Link>
         <ThemeToggle />
       </div>
     </nav>
