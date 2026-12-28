@@ -2,6 +2,7 @@
     "navigation": {
         "home": "/",
         "youtube": "/youtube",
-        "apps": "/apps"
+        "apps": "/apps",
+        "boards": "/boards"
     }
 }

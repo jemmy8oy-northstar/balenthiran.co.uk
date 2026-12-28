@@ -1,0 +1,130 @@
+.boards {
+  width: 100%;
+  margin-top: 80px;
+}
+
+.boards h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+/* !important: index.css sets heading sizes on phones with !important. */
+.boards h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-family: var(--font-main);
+  font-size: 0.85rem !important;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.boards-count {
+  padding: 1px 10px;
+  border: 1px solid var(--glass-border);
+  border-radius: 10px;
+  background: var(--bg-card);
+  font-size: 0.75rem;
+  letter-spacing: 0;
+}
+
+.boards-tabs {
+  display: flex;
+  gap: 4px;
+  max-width: 420px;
+  margin-bottom: 28px;
+  padding: 4px;
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  background: var(--bg-card);
+}
+
+.boards-tabs a {
+  flex: 1;
+  padding: 8px 4px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.boards-tabs a[aria-current] {
+  background: var(--accent-primary);
+  color: #fff;
+}
+
+.boards-stages {
+  display: grid;
+  gap: 24px;
+}
+
+.boards-stages ul {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+}
+
+.boards-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 15px;
+  border: 1px solid var(--glass-border);
+  border-radius: 14px;
+  background: var(--bg-card);
+}
+
+a.boards-card:hover {
+  background: var(--glass-hover-bg);
+}
+
+.boards-card strong,
+.boards-card small {
+  display: block;
+}
+
+.boards-card small {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--text-secondary);
+}
+
+.boards-go {
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.boards-go,
+.boards-back {
+  color: var(--accent-primary);
+}
+
+.boards-back {
+  display: inline-block;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.boards-about {
+  margin: -8px 0 24px;
+  color: var(--text-secondary);
+}
+
+.boards-updated {
+  margin-top: 28px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* A column per stage, as on the sprint boards this replaces. */
+@media (min-width: 769px) {
+  .boards-stages {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    align-items: start;
+  }
+}
