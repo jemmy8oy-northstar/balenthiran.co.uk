@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:05:00Z",
+  "updated": "2026-12-28T16:37:37Z",
   "featureStages": [
     "In Progress",
     "Planning",
@@ -20,6 +20,35 @@
         "Retired"
       ],
       "items": [
+        {
+          "id": "kit-v3",
+          "name": "Kit V3",
+          "note": "Planning the whole product before building",
+          "stage": "Planning",
+          "about": "An app where you plan a project by chatting with your own bot. A separate app from James AI.",
+          "features": [
+            {
+              "name": "1. Plan by chat",
+              "note": "An app for planning a project with your own bot. Voice and video come later",
+              "stage": "Planning"
+            },
+            {
+              "name": "2. GitHub",
+              "note": "Plans upload to GitHub instead of only staying on the device",
+              "stage": "Backlog"
+            },
+            {
+              "name": "3. A bot that builds the ideas",
+              "note": "Hosted in the cloud. Needs a lot of design first",
+              "stage": "Backlog"
+            },
+            {
+              "name": "4. Spec and tests",
+              "note": "Spec says what's wanted, tests show what's built, and coverage shows a repo's health",
+              "stage": "Backlog"
+            }
+          ]
+        },
         {
           "id": "boards",
           "name": "These boards",
@@ -42,30 +71,10 @@
         {
           "id": "james-ai",
           "name": "James AI",
-          "note": "In use. Its roadmap is inside",
+          "note": "In use, and staying as it is",
           "stage": "On Going - Passive",
           "about": "The iPhone app James films in. It shows Claude's questions while he talks.",
           "features": [
-            {
-              "name": "1. Plan by video, voice or text",
-              "note": "An app for anyone to plan a project with the bot. Files stay on the device at first",
-              "stage": "Backlog"
-            },
-            {
-              "name": "2. GitHub",
-              "note": "Plans upload to GitHub instead of only staying on the device",
-              "stage": "Backlog"
-            },
-            {
-              "name": "3. A bot that builds the ideas",
-              "note": "Hosted in the cloud. Needs a lot of design first",
-              "stage": "Backlog"
-            },
-            {
-              "name": "4. Spec and tests",
-              "note": "Spec says what's wanted, tests show what's built, and coverage shows a repo's health",
-              "stage": "Backlog"
-            },
             {
               "name": "Faster questions",
               "note": "About 30 seconds after filming stops",
@@ -96,9 +105,9 @@
         },
         {
           "id": "kit",
-          "name": "Kit",
-          "note": "Online, no work. What comes next is James AI's roadmap",
-          "stage": "On Hold"
+          "name": "Kit V2",
+          "note": "Replaced by Kit V3",
+          "stage": "Retired"
         },
         {
           "id": "tracks",
