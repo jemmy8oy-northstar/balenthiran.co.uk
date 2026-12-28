@@ -33,6 +33,11 @@
               "stage": "Planning"
             },
             {
+              "name": "Mock-ups",
+              "note": "Get the experience right on paper before building anything",
+              "stage": "Backlog"
+            },
+            {
               "name": "2. GitHub",
               "note": "Plans upload to GitHub instead of only staying on the device",
               "stage": "Backlog"
@@ -45,6 +50,21 @@
             {
               "name": "4. Spec and tests",
               "note": "Spec says what's wanted, tests show what's built, and coverage shows a repo's health",
+              "stage": "Backlog"
+            },
+            {
+              "name": "Edit files by hand",
+              "note": "The bot sees what you changed",
+              "stage": "Backlog"
+            },
+            {
+              "name": "The bot knows which page you're on",
+              "note": "So it has the context when you start a chat",
+              "stage": "Backlog"
+            },
+            {
+              "name": "More boards",
+              "note": "Processes and videos",
               "stage": "Backlog"
             }
           ]
