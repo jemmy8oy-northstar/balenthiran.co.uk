@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:37:37Z",
+  "updated": "2027-01-01T13:05:00Z",
   "featureStages": [
     "In Progress",
     "Planning",
@@ -197,8 +197,8 @@
         {
           "id": "resolutions",
           "name": "2027 resolutions",
-          "note": "And a look back at 2026",
-          "stage": "Needs Thumbnail"
+          "note": "Posted 1 January 2027",
+          "stage": "Uploaded"
         },
         {
           "id": "open-habit",
